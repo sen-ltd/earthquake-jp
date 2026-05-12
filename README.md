@@ -81,5 +81,6 @@ MIT — see [LICENSE](./LICENSE).
 ## Links
 
 - 🌐 Demo: https://sen.ltd/portfolio/earthquake-jp/
+- 📝 記事: https://qiita.com/sen-ltd/items/abed158bf83cf038cd8a
 - 📝 dev.to: https://dev.to/sendotltd/a-real-time-earthquake-map-for-japan-in-300-lines-of-javascript-usgs-geojson-leaflet-4oeh
 <!-- /sen-publish:links -->
