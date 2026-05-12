@@ -1,0 +1,12 @@
+{
+  "name": "earthquake-jp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time map of earthquakes near Japan. Pulls the USGS GeoJSON feed (CORS-friendly, no auth), renders on a Leaflet map with log-magnitude circle radius and depth-encoded color.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8090"
+  },
+  "license": "MIT"
+}
