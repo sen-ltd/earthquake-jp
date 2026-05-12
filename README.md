@@ -76,3 +76,10 @@ npm test
 ## ライセンス
 
 MIT — see [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/earthquake-jp/
+- 📝 dev.to: https://dev.to/sendotltd/a-real-time-earthquake-map-for-japan-in-300-lines-of-javascript-usgs-geojson-leaflet-4oeh
+<!-- /sen-publish:links -->
